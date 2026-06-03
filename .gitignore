@@ -1,0 +1,13 @@
+# Ignore sensitive configuration containing API keys or credentials
+config.json
+
+# Ignore local project registry (paths differ between machines)
+projects/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore any local environment files
+.env
+.env*.local
